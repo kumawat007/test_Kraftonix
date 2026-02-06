@@ -107,7 +107,18 @@ export class MemStorage implements IStorage {
 
     seedData.forEach((p) => {
       const id = randomUUID();
-      this.products.set(id, { ...p, id, badge: p.badge ?? null });
+      const product: Product = {
+        id,
+        name: p.name,
+        description: p.description,
+        price: p.price,
+        category: p.category,
+        image: p.image,
+        inStock: p.inStock ?? true,
+        rating: p.rating ?? 4.5,
+        badge: p.badge ?? null,
+      };
+      this.products.set(id, product);
     });
   }
 
@@ -144,7 +155,17 @@ export class MemStorage implements IStorage {
 
   async createProduct(insertProduct: InsertProduct): Promise<Product> {
     const id = randomUUID();
-    const product: Product = { ...insertProduct, id, badge: insertProduct.badge ?? null };
+    const product: Product = {
+      id,
+      name: insertProduct.name,
+      description: insertProduct.description,
+      price: insertProduct.price,
+      category: insertProduct.category,
+      image: insertProduct.image,
+      inStock: insertProduct.inStock ?? true,
+      rating: insertProduct.rating ?? 4.5,
+      badge: insertProduct.badge ?? null,
+    };
     this.products.set(id, product);
     return product;
   }
