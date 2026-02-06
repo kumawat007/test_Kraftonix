@@ -1,0 +1,29 @@
+Create a world-class, responsive 3D e-commerce experience for "AeroMake," a premium RC & Drone Engineering Marketplace. The design must feature a fully functional "Dynamic Theme Toggle" (Light/Dark Mode).
+
+1. Dual-Theme Visual Identity (System-Adaptive):
+
+Dark Mode (Night Ops Edition): Background: Deep Matte Black (#080808). UI Cards: Glassmorphism with 10% opacity and blurred background. Accents: Neon Cyan (#00F0FF) for primary actions. Text: Silver-White.
+
+Light Mode (Engineering Lab Edition): Background: Clean Ceramic White (#FAFAFA). UI Cards: Soft shadows (Neumorphism inspiration) with crisp white borders. Accents: International Orange (#FF4500) for a high-visibility industrial look. Text: Dark Slate Grey (#1A1A1A) for maximum readability.
+
+Toggle Interaction: A floating pill-shaped switch in the navbar with Sun/Moon icons that triggers a smooth 0.4s color transition for the entire page.
+
+2. High-Fidelity Layout & 3D Integration:
+
+Hero Section: A split-screen layout. Left side: Large, bold typography "ENGINEER. PRINT. FLY." Right side: A photorealistic 3D Drone hovering. Interaction: Moving the mouse simulates a "flashlight" effect on the drone in Dark Mode, and distinct soft studio lighting in Light Mode.
+
+Smart Navigation: Sticky glass-nav containing: [Products, Custom 3D Services, Community, Cart, Theme Toggle].
+
+Product Showcase (The "Spec Sheet" Look): Instead of simple boxes, use "Technical Blueprint" style cards. When hovered, the 3D model of the RC part rotates 360 degrees. Display key specs (Voltage, Weight, Material) like a HUD (Heads-Up Display).
+
+3. Conversion Triggers:
+
+Dynamic CTA Buttons: The "Add to Cart" button should pulse gently. In Light mode, it uses a solid industrial orange. In Dark mode, it glows.
+
+Trust Indicators: A marquee strip showing logos of top tech partners, rendered in monochrome (adapts to theme contrast).
+
+4. Animation & Physics:
+
+Implement "Scroll-linked Physics": As the user scrolls to the 'Motors' section, the 3D drone propeller spins faster.
+
+Smooth easing on all theme transitions (no jarring flashes)
