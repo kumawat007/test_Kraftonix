@@ -21,3 +21,4 @@ This repository contains the source code for the Kraftonix test website. It appe
 ### 1. Preview 👀
 
 ```bash
+test-kraftonix.vercel.app
