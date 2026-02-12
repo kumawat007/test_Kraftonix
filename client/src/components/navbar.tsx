@@ -4,6 +4,7 @@ import { ShoppingCart, Menu, X, Cpu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useCartStore } from "@/lib/cartStore";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const navLinks = [
   { label: "Shop", href: "#products" },
@@ -34,22 +35,14 @@ export function Navbar() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-background/80 backdrop-blur-xl border-b border-border/50"
-          : "bg-transparent"
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-xl border-b border-border/50 transition-all duration-300"
       data-testid="navbar"
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <div className="flex items-center justify-between gap-4 h-16">
-          <a href="#" className="flex items-center gap-2 shrink-0" data-testid="link-logo">
-            <div className="w-8 h-8 rounded-md bg-primary/10 border border-primary/20 flex items-center justify-center">
-              <Cpu className="w-4 h-4 text-primary" />
-            </div>
-            <span className="font-bold text-lg tracking-tight text-foreground">
-              Aero<span className="text-primary">Make</span>
-            </span>
+        <div className="flex items-center justify-between gap-4 h-20">
+          <a href="/" className="flex items-center h-[75px] px-1 shrink-0 dark:bg-white dark:backdrop-blur-md dark:border dark:border-white/10 dark:shadow-[0_0_15px_rgba(255,255,255,0.2)] rounded-xl transition-all" data-testid="link-logo">
+            <img src="/android-chrome-512x512.png" alt="Kraftonix 3D" className="h-[80px] w-auto" />
+            <img src="/Kraftonix01.png" alt="Kraftonix 3D" className="hidden md:block h-auto w-[180px] object-contain" />
           </a>
 
           <div className="hidden md:flex items-center gap-1">
@@ -80,6 +73,8 @@ export function Navbar() {
                 </span>
               )}
             </Button>
+
+            <ThemeToggle />
 
             <Button
               size="icon"

@@ -21,11 +21,11 @@ function WireframeGear() {
       <mesh ref={meshRef}>
         <torusKnotGeometry args={[1, 0.35, 128, 16]} />
         <meshStandardMaterial
-          color="#0ea5e9"
+          color="#0D6EFD"
           wireframe
           transparent
           opacity={0.4}
-          emissive="#0ea5e9"
+          emissive="#0D6EFD"
           emissiveIntensity={0.2}
         />
       </mesh>
@@ -134,8 +134,8 @@ export function ServicesSection() {
             >
               <Canvas camera={{ position: [3, 2, 3], fov: 50 }}>
                 <ambientLight intensity={0.2} />
-                <pointLight position={[5, 5, 5]} intensity={0.5} color="#f97316" />
-                <pointLight position={[-5, 3, -5]} intensity={0.3} color="#0ea5e9" />
+                <pointLight position={[5, 5, 5]} intensity={0.5} color="#ff5e00ff" />
+                <pointLight position={[-5, 3, -5]} intensity={0.3} color="#0D6EFD" />
                 <WireframeGear />
               </Canvas>
             </Suspense>

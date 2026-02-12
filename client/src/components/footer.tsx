@@ -8,18 +8,16 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div className="md:col-span-1">
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-7 h-7 rounded-md bg-primary/10 border border-primary/20 flex items-center justify-center">
-                <Cpu className="w-3.5 h-3.5 text-primary" />
-              </div>
-              <span className="font-bold text-foreground">
-                Aero<span className="text-primary">Make</span>
-              </span>
+              <a href="/" className="flex items-center shrink-0 dark:bg-white dark:backdrop-blur-md dark:border dark:border-white/10 dark:shadow-[0_0_15px_rgba(255,255,255,0.2)] rounded-xl px-2 py-1 transition-all" data-testid="link-logo">
+                <img src="/android-chrome-512x512.png" alt="Kraftonix 3D" className="h-[80px] w-auto" />
+                <img src="/Kraftonix01.png" alt="Kraftonix 3D" className="hidden md:block h-auto w-[180px] object-contain" />
+              </a>
             </div>
             <p className="text-muted-foreground text-xs leading-relaxed mb-4">
               Premium marketplace for RC components, racing drones, and custom 3D printing services.
             </p>
             <div className="flex items-center gap-2">
-              <a href="#" className="w-8 h-8 rounded-md bg-muted/50 flex items-center justify-center text-muted-foreground hover-elevate" data-testid="link-github">
+              <a href="https://github.com/kumawat007/" className="w-8 h-8 rounded-md bg-muted/50 flex items-center justify-center text-muted-foreground hover-elevate" data-testid="link-github">
                 <SiGithub className="w-4 h-4" />
               </a>
               <a href="#" className="w-8 h-8 rounded-md bg-muted/50 flex items-center justify-center text-muted-foreground hover-elevate" data-testid="link-discord">
@@ -66,7 +64,7 @@ export function Footer() {
 
         <div className="border-t border-border pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-[10px]" data-testid="text-copyright">
-            2026 AeroMake 3D. All rights reserved.
+            2026 Kraftonix. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <a href="#" className="text-muted-foreground text-[10px] hover:text-foreground transition-colors" data-testid="link-privacy">Privacy</a>
